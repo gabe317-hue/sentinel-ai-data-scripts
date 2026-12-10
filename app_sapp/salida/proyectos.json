@@ -1,0 +1,152 @@
+[
+ {
+  "clave": "corredor_turistico",
+  "nombre": "Corredor Turístico El Progreso-Tela y tramos SPS-El Progreso y La Barca-El Progreso",
+  "sector": "Vial",
+  "estado_sapp": "Finalizado",
+  "url_documentacion": "https://www.sapp.gob.hn/corredorlogisticoturistico",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Con el proyecto Corredor Turístico, se esperaba reducir los tiempos de viaje hacia la zona norte del país donde existen muchos destinos turísticos, mejorando  las condiciones de seguridad vial para los viajeros ampliando la carretera a cuatro carriles. | CONCESIONARIO/OPERADOR | AUTOPISTAS DEL ATLÁNTICO S.A. DE C.V. (ADASA)",
+   "INTEGRANTES DEL CONSORCIO": "CI GRODCO DE COLOMBIA, | CI GRODCO DE PANAMÁ Y PROFESIONALES DE LA CONSTRUCCIÓN (PRODECON) DE HONDURAS",
+   "CONCEDENTE": "INSEP",
+   "SUPERVISOR": "NIPPON KOEI | NIPPON KOEI LAC | GABINETE TÉCNICO S.A. DE C.V. | PLAZO DE LA CONCESIÓN | 30 AÑOS | MONTO DE INVERSIÓN REFERENCIAL | USD  98,202,923 | PLAZO DE EJECUCIÓN DE OBRAS | 51 MESES | MONTO DE LA CONCESIÓN"
+  },
+  "n_documentos": 26
+ },
+ {
+  "clave": "aeropuertos_intl",
+  "nombre": "Aeropuertos Internacionales (Toncontín, Golosón, Ramón Villeda Morales, Juan Manuel Gálvez)",
+  "sector": "Aeroportuaria",
+  "estado_sapp": "Finalizado",
+  "url_documentacion": "https://www.sapp.gob.hn/aero",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "La Concesión de operación, mantenimiento, explotación, prestación y ampliación de los Aeropuertos, de las actividades Aéreas en los Aeropuertos, y de las Actividades Complementarias",
+   "CONCESIONARIO": "INTERAIRPORTS, IASA",
+   "INTEGRANTES DEL CONSORCIO": "N/A",
+   "CONCEDENTE": "INSEP",
+   "SUPERVISOR": "SUPERVISADO DIRECTAMENTE POR LA SUPERINTENDENCIA DE APP MEDIANTE LA DIRECCIÓN TÉCNICA. | PLAZO DE LA CONCESIÓN | 20 AÑOS | MONTO DE INVERSIÓN REFERENCIAL | USD 62,482,352.36 | FECHA DE ADJUDICACIÓN | 22 / 06 / 1999 | FECHA DE APROBACIÓN EN EL CONGRESO NACIONAL"
+  },
+  "n_documentos": 8
+ },
+ {
+  "clave": "eeh",
+  "nombre": "Empresa Energía Honduras (recuperación de pérdidas ENEE)",
+  "sector": "Energía",
+  "estado_sapp": "Finalizado",
+  "url_documentacion": "https://www.sapp.gob.hn/eehdocumentos",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Garantizar la correcta administración y cobertura de la distribución de energía eléctrica a nivel nacional, impulsando la disminución de la mora por parte de los usuarios, expandir el servicio de energía eléctrica a nivel urbano y rural; para así reducir las pérdidas técnicas por parte de la Empresa Nacional de Energía Eléctrica (ENEE)",
+   "CONCESIONARIO": "EMPRESA ENERGÍA HONDURAS(EEH)",
+   "INTEGRANTES DEL CONSORCIO": "N/A",
+   "CONCEDENTE": "EMPRESA NACIONAL DE ENERGÍA ELÉCTRICA (ENEE)",
+   "SUPERVISOR": "MANITOBA HYDRO INTERNATIONAL | PLAZO DE LA CONCESIÓN | 7 AÑOS Y 6 MESES | MONTO DE INVERSIÓN REFERENCIAL | $ 358,197,682.23 | FECHA DE ADJUDICACIÓN | 14 / 12 / 2015 | PLAZO DE FIDEICOMISO"
+  },
+  "n_documentos": 13
+ },
+ {
+  "clave": "corredor_logistico",
+  "nombre": "Corredor Logístico",
+  "sector": "Vial",
+  "estado_sapp": "Activo",
+  "url_documentacion": "",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "- Mejorar la infraestructura vial del país ampliando la carretera CA-5 a cuatro carriles. | - Tener una vía de primer nivel cumpliendo con estándares de servicio. | - Facilitar el traslado de mercancías y personas entre las principales ciudades y centros de desarrollo comercial del país. | - Ahorro de combustible para los usuarios al tener una vía de cuatro carriles. | - Reducir el número de accidentes en la carretera al mantenerla vía en óptimas condiciones.",
+   "INTEGRANTES DEL CONSORCIO": "HIDALGO E HIDALGO S.A. DE C.V. DE ECUADOR (H&H) | / | CONSTRUCCIÓN Y ADMINISTRACIÓN DE PERÚ (CASA)",
+   "CONCEDENTE": "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)",
+   "SUPERVISOR": "Empresa de ingeniería contratada por el Estado de Honduras para asegurar la calidad de las obras ejecutadas por el concesionario. | BANCOS FINANCIADORES: | Otorgan el financiamiento al Operador | AGENTES ASEGURADORES: | Otorgan seguros y garantías a favor del Estado de Honduras para proteger las inversiones contra diferentes riesgos | A todos los usuarios del Corredor Logístico se les recuerda que la Concesionaria Vial de Honduras tiene disponible el COVI PASS para agilizar tu paso por las casetas de peaje."
+  },
+  "n_documentos": 0
+ },
+ {
+  "clave": "corredor_lenca",
+  "nombre": "Corredor Lenca",
+  "sector": "Vial",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/corredorlenca-1",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "ETAPA I, II y III: | Reducir los tiempos de viaje hacia la zona occidental del país donde existen lugares potenciales en cuanto a turismo, mejorando también las condiciones de seguridad vial para los viajeros. | CONCESIONARIO/OPERADOR (ETAPAS I Y II) | WILLIAM Y MOLINA | CONCESIONARIO/OPERADOR (ETAPA III) | ETERNA | BANCO FIDUCIARIO | FICOHSA",
+   "CONCEDENTE": "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) | SUPERVISOR (ETAPAS I Y II) | TECNISA | SUPERVISOR (ETAPA III) | CONSORCIO SAYBE, S.A. | CIC | PLAZO DE LA CONCESIÓN | ETAPA I 4 AÑOS | ETAPA II 3 AÑOS",
+   "SUPERVISOR": "BANCOS FICOHSA: | Banco Financiado"
+  },
+  "n_documentos": 22
+ },
+ {
+  "clave": "siglo_xxi",
+  "nombre": "Siglo XXI",
+  "sector": "Urbana",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/siglo21-1",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Diseño, Construcción, Financiamiento, Administración, Mantenimiento y Transferencia de Obras Públicas de Infraestructura Vial.",
+   "INTEGRANTES DEL CONSORCIO": "CONSTRUCTORA WILLIAM Y MOLINA | | | INMOBILIARIA DEL VALLE SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE",
+   "CONCEDENTE": "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT) | SUPERVISOR DE DISEÑO | MADEC | SUPERVISOR DE OBRA | SAYBE Y ASOCIADOS S. DE R.L. | PLAZO DE LA CONCESIÓN | 15 AÑOS | MONTO DE INVERSIÓN REFERENCIAL",
+   "CONCESIONARIO": "INSTITUTO DE LA PROPIEDAD: | Encargado de recaudar la tasa vehicular | AGENTES BANCARIOS: | Encargados de manejar el Fideicomiso. | AGENTES ASEGURADORES: | Otorgan seguros y garantías a favor del Estado de Honduras para proteger las inversiones contra diferentes riesgos"
+  },
+  "n_documentos": 10
+ },
+ {
+  "clave": "centro_civico",
+  "nombre": "Centro Cívico Gubernamental",
+  "sector": "Urbana",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/centrocivicogubernamental-1",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Con el Centro Cívico se busca optimizar y simplificar la operación del Gobierno de Honduras, concentrando la mayoría de instituciones públicas en un solo lugar, con el fin de mejorar la institucionalidad, garantizando una calidad de servicio a la ciudadanía e incentivar la transparencia."
+  },
+  "n_documentos": 24
+ },
+ {
+  "clave": "la_lima",
+  "nombre": "La Lima",
+  "sector": "Urbana",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/lalimamiciudad",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Diseño, Construcción, Financiamiento, Administración, Mantenimiento y Transferencia de Obras Públicas de Infraestructura Vial.",
+   "INTEGRANTES DEL CONSORCIO": "EMPRESAS GRUPO MC, S.A. DE C.V. Y EQUIPOS Y DESARROLLOS DE HONDURAS S.A.",
+   "CONCEDENTE": "MUNICIPALIDAD DE LA LIMA | SUPERVISOR DE DISEÑO | MADEC | SUPERVISOR DE OBRA | SAYBE Y ASOCIADOS S. DE R.L. | PLAZO DE LA CONCESIÓN | 16 AÑOS | MONTO DE INVERSIÓN REFERENCIAL",
+   "CONCESIONARIO": ""
+  },
+  "n_documentos": 11
+ },
+ {
+  "clave": "palmerola",
+  "nombre": "Aeropuerto Internacional Palmerola",
+  "sector": "Aeroportuaria",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/palmerolaairport",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Dotar al país de un Aeropuerto Internacional cumpliendo los estándares y certificaciones internacionales de seguridad, atención a los usuarios y de servicios de transporte de pasajeros y de carga, permitiendo elevar la competitividad de Honduras como país al contar con infraestructura aeroportuaria de primer orden a nivel nacional e internacional.",
+   "CONCESIONARIO": "PALMEROLA INTERNATIONAL AIRPORT S.A. (PIA)",
+   "CONCEDENTE": "SECRETARÍA DE ESTADO EN LOS DESPACHOS DE INFRAESTRUCTURA Y TRANSPORTE (SIT)",
+   "SUPERVISOR": "COALIANZA: | Estructurador del Proyecto | PALMEROLA INTERNATIONAL AIRPORT - OPERADOR PRIVADO"
+  },
+  "n_documentos": 19
+ },
+ {
+  "clave": "contenedores_pc",
+  "nombre": "Terminal de Contenedores y Carga General de Puerto Cortés",
+  "sector": "Portuaria",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/contenedoresycarga",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Diseñar y Construir las obras adaptando el equipamiento necesario para la operación y explotación de la Terminal. Financiando el mismo para cumplir con la prestación de los servicios y brindar el mantenimiento necesario para la sostenibilidad del proyecto y su futura reversión de bienes al estado. | BANCO FIDUCIARIO | FICOHSA | CONCESIONARIO/OPERADOR | OPERADORA PORTUARIA CENTROAMERICANA (OPC)",
+   "CONCEDENTE": "Operadora Portuaria Centroamericana (OPC):",
+   "CONCESIONARIO": "Banco Ficohsa: | Fiduciario | MBDEIN:",
+   "SUPERVISOR": "NATHAN ASSOCIATES: | Inspector de la Operación | TECNISA | Inspector de obras | SUPERINTENDENDIA DE ALIANZA PÚBLICO PRIVADA (SAPP): | Regulador de asuntos contractuales"
+  },
+  "n_documentos": 11
+ },
+ {
+  "clave": "graneles_pc",
+  "nombre": "Terminal de Graneles Sólidos de Puerto Cortés",
+  "sector": "Portuaria",
+  "estado_sapp": "Activo",
+  "url_documentacion": "https://www.sapp.gob.hn/granelessolidos",
+  "ficha": {
+   "OBJETIVO DEL PROYECTO": "Mejorar la infraestructura de la Terminal de Gráneles Sólidos, ampliar y modernizar la misma para que la operación sea mas eficiente. | BANCO FIDUCIARIO | BANCO ATLANTIDA | CONCESIONARIO 1 | TERMINAL ESPECIALIZADA DE HONDURAS ​(TEH) | CONCESIONARIO 2 | AVANZA",
+   "CONCEDENTE": "- SUPERINTENDENCIA DE ALIANZA PÚBLICO PRIVADA (SAPP): | Regulador de asuntos contractuales"
+  },
+  "n_documentos": 12
+ }
+]
