@@ -20,7 +20,7 @@ Fuentes: expediente SAPP en `pdf/` y `txt/` (número de archivo entre paréntesi
 | 17-jun-2016 | SAPP recibe las obras de "puesta a punto" (116.7 km) | (24) |
 | 7-oct-2016 | Empieza la explotación: ADASA comienza a cobrar peaje | (11, OCR) |
 | nov-2016 | SAPP verifica una inversión de ADASA de US$33.3M (Acta 48-SAPP, 14-feb-2017) | (24) |
-| **3-abr-2017** | **Adenda Nº 5**, firmada por **Roberto Ordóñez** (INSEP), Gámez (COALIANZA) y Antonio Tavel Molina (ADASA): el Estado paga una remuneración diaria cuando no se puede cobrar peaje por protestas. SAPP da su no objeción el mismo día | (11, OCR); (24) |
+| **3-abr-2017** | **Adenda Nº 5**: el encabezado nombra a Roberto Ordóñez por INSEP, pero la firma **Roberto Pineda** ("Secretario de Estado por Ley"; verificado en el PDF, S506), con Gámez (COALIANZA) y Antonio Tavel Molina (ADASA): el Estado paga una remuneración diaria cuando no se puede cobrar peaje por protestas. SAPP da su no objeción el mismo día | (11, OCR); (24) |
 | 28-ago-2017 | SAPP multa a ADASA con US$45,000 por no entregar la garantía de operación (recurrida) | (25) |
 | dic-2017 | Protestas sociales; queman y destruyen las casetas de peaje (San Manuel, entre San Pedro Sula y El Progreso) | (06, OCR) |
 | 30-mar-2018 | Avance físico-financiero: 25.65% = US$41.7M | (06, OCR) |
@@ -34,6 +34,6 @@ Fuentes: expediente SAPP en `pdf/` y `txt/` (número de archivo entre paréntesi
 | 8-dic-2026 | El procurador Dagoberto Aspra hace pública la denuncia; la PGR dice que alegó corrupción ante el CIADI | prensa |
 
 ## Puntos clave
-- Ordóñez firmó las dos adendas que cambiaron pagos y terminación (2015 y 2017); Bográn firmó la terminación (2018); Hernández era presidente cuando el Ejecutivo envió la terminación al Congreso.
+- Ordóñez firmó la Adenda 4 (2015), que cambió pagos e IMAG; la Adenda 5 (2017) la firmó Roberto Pineda como ministro interino; Bográn firmó la terminación (2018); Hernández era presidente cuando el Ejecutivo envió la terminación al Congreso.
 - El contrato se terminó con 26% de obra hecha, y la inversión estimada había subido de US$98.2M a US$162.5M.
 - Pendiente: fecha exacta de firma del Acuerdo de Terminación; pagos reales del Estado a ADASA; informe de PwC-Chile.
