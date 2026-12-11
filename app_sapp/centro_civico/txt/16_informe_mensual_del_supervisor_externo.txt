@@ -1,0 +1,1377 @@
+Tabla de
+Contenido
+
+ 01-03   Resumen Ejecutivo
+
+
+04- 05   Datos Generales del Proyecto
+
+
+06-08    Análisis al Sistema de Información
+
+
+   09    Supervisión durante la Operación
+
+
+ 10-22   Análisis de Operación por Servicio
+
+
+ 23-26   Análisis de Operación por Gestión
+
+
+   27    Reporte Mensual de Desempeño
+
+
+   28    Medio Ambiente y Protección Civil
+
+
+29-30    Conclusiones
+
+
+    31   Adjuntos
+Resumen Ejecutivo
+
+
+
+
+Supervisión de Operación del Grupo Promotor Aries (GPA)
+
+En cumplimiento de sus responsabilidades establecidas en el Anexo 16 "Mecanismos de Supervisión",
+sección 3, dentro del CONTRATO DE ALIANZA PÚBLICO-PRIVADA PARA LA PRESTACIÓN DE LOS
+SERVICIOS Y EL DISEÑO, FINANCIAMIENTO, DEMOLICIÓN, CONSTRUCCIÓN, EQUIPAMIENTO,
+PROVISIÓN DEL MOBILIARIO, OPERACIÓN, EXPLOTACIÓN Y MANTENIMIENTO DE LAS INSTALACIONES
+RELACIONADAS CON EL CENTRO CÍVICO GUBERNAMENTAL, EN EL MUNICIPIO DEL DISTRITO CENTRAL
+DE LA REPÚBLICA DE HONDURAS, presenta el informe mensual correspondiente al mes de octubre
+del 2026
+
+Este informe valida el nivel de disponibilidad, calidad y desempeño en la prestación     de los
+servicios por parte del Inversionista Operador Privado (IOP) de acuerdo con lo estipulado en el
+Contrato. A continuación se informa el desempeño por Servicio:
+
+
+
+                                                                                                    01
+SERVICIOS OBLIGATORIOS
+NO COMERCIALES
+
+
+      Servicio de                      Servicio de                      Servicio de
+      Mantenimiento                    Jardinería                       Provisión y Gestión
+
+
+
+204          Solicitudes        01              Solicitudes      05            Solicitudes
+
+
+77%         Eﬁciencia        100%               Eﬁciencia      100%            Eﬁciencia
+
+
+56%         Desempeño          100              Desempeño       100%           Desempeño
+
+                                %
+
+
+
+     Servicio de                          Servicio de                   Servicio de
+     Telecomunicaciones                   Seguridad                     Limpieza
+
+
+
+ 6          Solicitudes         01              Solicitudes      02             Solicitudes
+
+
+100%       Eﬁciencia          100%              Desempeño       100%           Eﬁciencia
+
+
+83%        Desempeño          100%               Desempeño      80%            Desempeño
+
+
+
+
+                                                         Servicio de
+                       Servicio de
+                                                         Estacionamiento
+                       Primeros Auxilios
+                                                         Sin Cobro
+
+
+               02             Solicitudes
+                                                   01           Solicitudes
+
+            100%              Eﬁciencia
+                                                100%            Eﬁciencia
+
+            100%              Desempeño
+                                                  100          Desempeño
+
+                                                   %
+                                                                                              02
+SERVICIOS OBLIGATORIOS
+COMERCIALES
+
+
+
+
+            Servicio de                   Servicio de
+            Estacionamiento               Estacionamiento
+            Con Cobro                     Para Visitas
+
+
+      00           Solicitudes     01            Solicitudes
+
+
+      100%         Eﬁciencia     100%            Eﬁciencia
+
+
+      100         Desempeño       100%           Desempeño
+
+       %
+
+
+
+                           Servicio de
+                           Locales Comerciales
+
+
+
+                     00           Solicitudes
+
+
+                   100%           Eﬁciencia
+
+
+                   100%           Desempeño
+
+
+
+
+                                                               03
+                             Datos Generales del
+                                               Proyecto
+    El objetivo general del Contrato, es la ejecución de las Actividades Previas del Inversionista
+    Operador Privado y la prestación de los Servicios Obligatorios no Comerciales, los Servicios
+   Obligatorios Comerciales y los Servicios Opcionales, con el propósito de que las Instituciones
+  Participantes puedan ejercer los Servicios y Funciones del Estado que de acuerdo a las Leyes
+Aplicables tienen encomendadas y prestarlos eficientemente en las Instalaciones, de conformidad
+                              con lo que se establece en el Contrato.
+
+
+
+
+1   Contrato APP:
+    Contrato de Alianza Público Privada para la Prestación
+    de los Servicios y el Diseño, Financiamiento, Demolición,
+    Construcción, Equipamiento, Operación, Explotación y
+    Mantenimiento de las Instalaciones, relacionados con el
+
+
+
+                                                                2
+    Centro Cívico Gubernamental, en el Municipio del D.C
+    de la República de Honduras                                     IOP:
+                                                                    Desarrolladora y Operadora de Infraestructura de
+                                                                    Honduras S.A. de C.V. (DOIH).
+                                                                    Contratante:
+                                                                    SEFIN, Banco LAFISE
+                                                                    Banco Fiduciario:
+
+
+
+3
+    Supervisor de Proyecto:                                         Banco LAFISE
+    Consórcio Técnisa - Cinsa
+    Supervisor de Operación:
+    Grupo Promotor Aries
+
+
+
+                                                                4   Plazo del Fideicomiso:
+                                                                    30 Años
+                                                                    Plazo de la Concesión:
+                                                                    27 años y 8 meses
+
+
+
+
+5
+     Monto de Inversión Referencial:
+     USD 194,028,960.18
+     Plazo de Ejecución de Obras:
+     35 meses
+
+
+
+                                                                6   Firma del Contrato APP:
+                                                                    20/04/2016
+                                                                    Suscripción del Contrato de Fideicomiso:
+                                                                    20/12/2013
+
+
+
+
+7
+    Aprobación del Contrato en el Congreso
+    Nacional:
+    13/01/2014
+    Publicación del Contrato diario “La Gaceta”:
+    12/05/2014
+
+
+                                                                8   Decreto Ejecutivo:
+                                                                    PCM-062-2013
+                                                                    Decreto Legislativo:
+                                                                    No. 307-2013
+                                                                    Acreditación del cierre Financiero:
+
+
+
+9
+                                                                    22/11/2017
+     Fecha de Inicio de Obras:
+     05/12/2016
+     Estado Actual del Proyecto:
+     Etapa de Operación
+
+
+
+
+                                                                                                                       04
+                       Dependencias por
+   Unidad Funcional Autónoma
+
+
+   Torre 1             Torre 2
+
+
+
+
+1. INE               1. SEDESOL
+2. ADUANAS           2. UCCG / SEFIN
+3. PRONADERS         3. SEGOB**
+                                             CBA                 CBB                 CBC
+4. ANSEC             4. IHT
+5. SERNA             5. ENP
+6. SDE               6. SEVIAH
+7. ERSAPS            7. FHIS
+8. SEP**             8. SENPRENDE
+9. CICESCT           9. Programa
+10. SEFIN**          Ciudad Mujer
+11. UAFCE            10. SEDENA
+12. IHADFA           11. SSN                                                    1. INM
+13. DIDAPOL          12. SAPP                                1. IP              2. IP
+14. PGR              13. INJUVE                              2. SETRASS         3. ENEE
+15. Salones de       14.OPCE                                 3. SEDUC           4. Sala de
+Reuniones**          15.CNSS**                               4. SEMUJER         Periodistas**
+                                           1. SAR
+
+
+
+    15                  15                     1                 4                    4
+
+  ** La unidad funcional asignada a esta institución, es ocupada de forma parcial o total
+   por una institución que utiliza el espacio de manera temporal, bajo la autorización de
+                                             SEFIN.
+
+
+                                                                                                05
+Análisis al Sistema de
+Información
+
+
+
+
+Seguimiento de Documentación Operativa
+Actualmente, GPA no cuenta con acceso al Sistema de Información del IOP, y su contenido
+(operativo, técnico, estadístico y de informes periódicos) resulta insuficiente para atender los
+requerimientos establecidos en el Contrato. Además, el referido sistema se encuentra en la etapa
+de solución de controversias (oficio RDC-PCCG-0011-2026) y carece de la aprobación formal de la
+Contratante.
+
+A continuación, se presenta el seguimiento de la documentación operativa correspondientes al
+año contractual:
+
+
+
+
+                                                                                                   06
+    Estatus de documentación operativa entregados por IOP
+La tabla a continuación resume la clasificación de la documentación operativa de 2024 la cual se
+encuentra en procedimiento de solución de Controversia. La revisión de la documentación del año
+2025 se encuentra suspendida hasta que se proceda con el cumplimiento total de los requisitos
+descritos en el Contrato Asociación Público Privada en su Anexo 17 (Sección 4, inciso 4.2)
+relacionados con los pendientes de 2024. Asimismo, la revisión de los manuales de 2026 está
+condicionada a que el IOP detalle las modificaciones realizadas para proceder con su validación
+técnica. ver. doc.AH-CCG-055-2026
+
+                              CLASIFICACIÓN                      PRIMERA REVISIÓN SEGUNDA REVISIÓN
+
+                Rechazado                                                  0                        0
+
+                Sujeto a Modificación                                      14                       10
+
+                Proceder Sujeto a Modificación                             5                        4
+
+                Sin Comentarios                                            6                        14
+
+                No presentado                                              4                        1
+
+                Total                                                      29                       29
+
+                  Para más información consultar el Doc. RDC-PCCG-0305-2024 en la plataforma GPA
+
+
+
+    Estatus de Planos As Built desde la etapa de actividades previas
+
+El IOP ha realizado entregas parciales de los planos As Built correspondientes. Actualmente, dichos
+planos se encuentran en proceso de revisión y validación por parte de la Contratante. A
+continuación, se presenta el seguimiento correspondiente del año 2025 y 2026 (en curso):
+
+     FECHA                                   OFICIO / EVENTO                             ACCIONES REALIZADAS / ESTADO
+                                                                                      El RDC solicita prórroga de 3 meses para
+    31/1/2025           RDC-PCCG-0080-2025
+                                                                                      revisar los planos
+
+                                                                                      El RDC solicita prórroga de 3 meses para
+    29/4/2025           RDC-PCCG-0360-2025
+                                                                                      revisar los planos
+
+                                                                                      El RDC solicita prórroga de 3 meses para
+    24/7/2025           RDC-PCCG-0669-2025
+                                                                                      revisar los planos
+                        DOIH-CCG-641-2025 / Entrega planos As Built Torre 1 - Tercera
+    29/9/2025                                                                         Entrega de 571 planos digitales.
+                        vuelta.
+                                                                                      El RDC solicita prórroga de 3 meses para
+   22/10/2025           RDC-PCCG-0908-2025
+                                                                                      revisar los planos
+                                                                                      El RDC solicita prórroga de 3 meses para
+    20/1/2026           RDC-PCCG-0045-2026
+                                                                                      revisar los planos
+                                                                                      El RDC solicita prórroga de 3 meses para
+    20/4/2026           RDC-PCCG-0301-2026
+                                                                                      revisar los planos
+                                                                                      El RDC solicita prórroga de 3 meses para
+    17/7/2026           RDC-PCCG-0617-2026
+                                                                                      revisar los planos
+
+
+
+
+                                                               07
+     Libros de cierre del proyecto
+
+   El 18 de septiembre de 2024, la Supervisión de Operaciones solicitó al IOP autorización para realizar
+   una verificación aleatoria de los libros de cierre físicos, con el fin de compararlos con la versión
+   digital en SharePoint. El IOP aprobó la solicitud, y la verificación se realizó entre el 23 y 26 de
+   septiembre, y del 7 al 16 de octubre de 2024. A continuación, se presentan los resultados obtenidos.
+
+
+                       CLASIFICACIÓN                CANTIDAD                PORCENTAJE
+
+                            Distinto                     754                       32%
+
+                             Igual                      1,595                     67.7%
+
+                           Sin Definir                    6                        0.3%
+
+
+                           TOTAL                       2,355                     100%
+
+
+
+
+     Programa de Mantenimiento
+El Inversionista Operador Privado (IOP) entregó la documentación operativa correspondiente al año
+2026, incluyendo el Programa de Mantenimiento Anual, mediante el escrito DOIH-CCG-020-2026. Dicha
+documentación fue revisada por esta Supervisión, emitiéndose respuesta mediante el escrito
+AH-CCG-024-2026.
+
+No obstante lo anterior, el IOP ha continuado remitiendo los Programas de Mantenimiento Mensual vía
+correo electrónico. En relación con el Programa de Mantenimiento correspondiente al mes de
+septiembre de 2026, esta Supervisión formuló observaciones, las cuales fueron comunicadas al IOP por el
+mismo medio. Para más detalles, consultar en la plataforma GPA - Fichas_SM_2026.
+
+A continuación, se presenta el seguimiento correspondiente del año 2025 y 2026 (en curso):
+
+         Fecha                                                         Acción
+                         El IOP envía la documentación operativa y manuales, incluyendo el calendario de
+         4/2/2025
+                         mantenimiento del 2025 (DOIH-CCG-060-2025).
+                         La supervisión mediante AH-CCG-040-2025 solicita al RDC junto con el IOP den cumplimiento a lo
+                         establecido en el Anexo 17 “Procedimiento de Revisión”, Sección 4 “Resultado de la Revisión”,
+        21/2/2025
+                         inciso 4.2, en relación a la documentación operativa del 2024, para proceder a la revisión de la
+                         documentación del 2025
+                         La supervisión mediante AH-CCG-291-2025 solicita al IOP el calendario de mantenimiento
+        28/10/2025
+                         preventivo y el programa de actividades rutinarias correspondiente al año 2026.
+                         El IOP menciona que lo solicitado en el escrito anterior se encuentra en la fase final de
+        18/11/2025
+                         elaboración (DOIH-CCG-761-2025).
+                         El IOP envía el calendario de mantenimiento preventivo y el programa de actividades rutinarias
+        12/1/2026
+                         correspondiente al año 2026 (DOIH-CCG-020-2025).
+                         La Supervisión, mediante el oficio AH-CCG-024-2026, emite respuesta a la documentación
+        28/1/2026        remitida, a través de un informe que contiene las consideraciones y/o observaciones
+                         correspondientes.
+
+
+
+
+                                                         08
+  Supervisión durante la
+  Operación
+
+Grupo Promotor Aries S.A. de C.V. (GPA) supervisa el cumplimiento del Contrato APP por parte del
+Inversionista Operador Privado (IOP). Para ello, desarrolló una herramienta que compara datos de la
+Mesa de Atención Operativa (MAO) y del Reporte Mensual de Desempeño y Pago (RMDP). Asimismo,
+participó en la recepción de las Unidades Funcionales Autónomas (UFA) desde febrero 2020 a
+septiembre 2021. Actualmente, realiza recorridos aleatorios para veriﬁcar la atención de solicitudes
+registradas en la MAO.
+
+
+
+                          Torre I                                  Torre II
+              Oficio: RDC-PCCG-557-2021                  Oficio: RDC-PCCG-051-2020
+              Fecha de Inicio: 27/09/2021                Fecha de Inicio: 18/02/2020
+
+
+                           CBA                                       CBB
+              Oficio: RDC-PCCG-386-2020                  Oficio: RDC-PCCG-027-2021
+              Fecha de Inicio: 01/12/2020                Fecha de Inicio: 19/01/2021
+
+
+                                                   CBC
+                                    Oficio: RDC-PCCG-237-2021
+                                    Fecha de Inicio: 05/05/2021
+
+
+
+
+      Reuniones Externas
+Como Supervisor de Operaciones en apoyo al RDC, Grupo Promotor Aries participó en 1
+reunión externa en octubre dedicando 2.00 horas, y abordando coordinación de actividades,
+evaluación de desempeño y prevención de desafíos operativos.       Para más información
+referirse a la plataforma GPA - Fichas_RRE_2026.
+
+
+
+      Solicitudes de Variación
+En este sentido, y hasta el momento, esta supervisión tiene registro de 15 actas de variación
+autorizadas en el Centro Cívico Gubernamental (CCG), relacionadas con diversas instituciones.
+El monto aproximado según registros de estas actas asciende a L. 44.78 millones.         Para
+más información referirse a la plataforma GPA - Dashboard Variaciones.
+
+
+
+
+                                                   09
+Análisis de Operación
+por Servicios
+
+
+
+
+Evaluación de los Servicios Prestados
+
+Al corte de este informe, el Centro Cívico Gubernamental cuenta con once Servicios Obligatorios:
+ocho No Comerciales y tres Comerciales. La Supervisión de Operación realizó recorridos aleatorios
+en las cinco Unidades Funcionales Autónomas (UFA), incluyendo sótanos, para verificar su
+funcionamiento. El análisis se basa en las solicitudes registradas en la plataforma MAO y en el
+seguimiento de acuerdos mediante oficios.
+
+A continuación, se detallan los aspectos destacados de los Servicios No Comerciales y Comerciales
+durante la operación del CCG:
+
+
+
+
+                                                                                                    10
+                   Servicio
+                   Mantenimiento
+                 En el marco de las APP, el control y supervisión de los servicios es clave para asegurar el cumplimiento
+                 de objetivos. El Servicio de Mantenimiento, fundamental en este proceso, abarca infraestructura,
+                 instalaciones y equipos. Esta revisión analiza sus indicadores y resultados correspondientes a octubre de
+                 2026.
+
+
+                             Durante el mes de octubre no se registraron Órdenes de Trabajo Programadas (OTP) en el
+DISPONIBILIDAD
+
+
+
+
+                             sistema SIG, sin embargo, fueron enviadas 29 Órdenes de Trabajo No Programadas
+                             (OTNP) a través del correo electrónico, orientadas a la preservación de la imagen,
+                             conservación y funcionalidad de las instalaciones.
+
+                             Asi mismo, se constató que varias de las OTNPs emitidas no cuenta con las firmas
+                             correspondientes, lo cual limita la trazabilidad y validación formal de las actividades
+                             ejecutadas.
+
+
+
+
+                             Con el objetivo de verificar la calidad del servicio, esta supervisión realizó 5 inspecciones
+                             aleatorias y detectó 1 falla en un indicador del servicio. Para más detalles, consultar en la
+                             plataforma GPA - Fichas_SM_2026.
+ CALIDAD
+
+
+
+
+                              Indicadores Inspeccionados:                        Falla en Indicador:
+
+                               ➔    SM: IE-12                                     ➔    SM: IE-47
+                               ➔    SM: IE-33
+                               ➔    SM: IE-34
+                               ➔    SM: IE-61 (x2)
+
+
+
+
+                             Durante      el   presente  mes
+ DESEMPEÑO
+
+
+
+
+                             ingresaron 204 solicitudes a la
+                             MAO. Para más información
+                             referirse a la plataforma GPA -
+                             Dashboard MAO.
+
+
+
+
+                                                                  11
+                    Servicio
+                    Jardinería
+                 El objetivo del Servicio es mantener en óptimas condiciones la imagen e higiene del CCG, mediante el
+                 cuidado del paisajismo y el control de fauna nociva, conforme a la legislación vigente y los
+                 indicadores de desempeño. La supervisión verifica aleatoriamente su cumplimiento, revisando registros,
+                 condiciones generales e implementación de los procedimientos, así como los resultados
+                 correspondientes a Octubre de 2026.
+DISPONIBILIDAD
+
+
+
+
+                             El servicio de jardinería se mantiene operativo en la totalidad del complejo CCG, siendo
+                             ejecutado por la empresa ALSOS, subcontratada por el IOP. En conjunto con la
+                             Supervisión de Operaciones, se llevaron a cabo inspecciones aleatorias en distintas áreas
+                             del complejo para constatar el cumplimiento de las rutinas establecidas en el Manual
+                             Operativo vigente. No obstante, se identificó que el programa de rutinas no está
+                             disponible en la plataforma SIG y que no se registraron órdenes de trabajo no
+                             programadas relacionadas con este servicio.
+
+
+                             Con el objetivo de verificar la calidad del servicio, esta Supervisión realizó inspecciones
+                             aleatorias, cuyos resultados pueden consultarse en la plataforma GPA, en el apartado
+                             Fichas_SJ_2026. Por otra parte, el IOP respondió la solicitud de información mediante el
+                             escrito DOIH-CCG-843-2026, el cual fue objeto de observaciones atendidas por esta
+ CALIDAD
+
+
+
+
+                             Supervisión a través del escrito AH-CCG-263-2026. Ambos documentos pueden
+                             consultarse en la plataforma GPA.
+
+                             Indicadores Inspeccionados:
+                                                                                 Falla en Indicador:
+                              ➔     SJ: IE-07
+                              ➔     SJ: IE-10                                     ➔     SJ: IE-09
+
+
+
+
+                            Durante el presente mes ingresó
+ DESEMPEÑO
+
+
+
+
+                            una(1) solicitudes a la MAO. Para
+                            más información referirse a la
+                            plataforma GPA - Dashboard
+                            MAO.
+
+
+
+
+                                                                 12
+                   Servicio
+                   Provisión y Gestión de Servicios
+                 El servicio tiene como objetivo garantizar el uso eficiente de la energía y de los demás servicios
+                 públicos en el CCG, mediante la implementación de lineamientos operativos y procesos orientados a
+                 la mejora continua. La supervisión verifica que el IOP mantenga niveles adecuados de ahorro y
+                 eficiencia en la gestión de estos recursos, en cumplimiento de la normativa ambiental vigente.
+
+                            En octubre de 2026, el servicio en el Centro Cívico Gubernamental se mantuvo disponible
+                            y accesible, reflejando una gestión operativa eficiente que contribuyó a la satisfacción
+                            del usuario.
+DISPONIBILIDAD
+
+
+
+
+                            En este sentido, GPA continuará monitoreando la disponibilidad del servicio, con el
+                            propósito de verificar su continuidad y promover la mejora continua. No obstante,
+                            durante el presente período se registró una falla en el suministro de agua tratada y otra
+                            en el suministro de agua potable, ambas ocasionadas por desperfectos en accesorios de
+                            la red de distribución, las cuales generaron afectaciones en todo el complejo. Dichas
+                            fallas ocasionaron la suspensión del servicio por un período acumulado de hasta 23 horas.
+                            Es importante destacar que se ha mantenido en buena forma, la implementación de la
+                            colocación de recipientes con agua en las áreas afectadas como medida provisional de
+                            mitigación ante la suspensión del servicio. Derivado de la recurrencia de fallas en la red
+                            de tuberías, la Supervisión de Operaciones emitió, a solicitud de la Contratante, su
+                            opinión técnica respecto al oficio DOIH-CCG-730-2025 y al proceso de pruebas del
+                            sistema hidráulico, conforme a lo establecido en la Sección 18.1.19 del Contrato; sin
+ CALIDAD
+
+
+
+
+                            embargo, a la fecha, el IOP no ha emitido pronunciamiento al respecto. Finalmente se
+                            destaca que ante la crisis hídrica que atraviesa el municipio del distrito central,
+                            actualmente se realizan racionamientos de agua potable en el CCG.
+
+
+                            Con el objetivo de verificar la calidad del servicio, esta supervisión realizó inspecciones
+                            aleatorias. Para más detalles, consultar en la plataforma GPA - Fichas SPG 2026.
+
+                            Indicadores Inspeccionados:
+
+                              ➔    SPG: IE-01
+                              ➔    SPG: IE-02
+                              ➔    SPG: IE-03
+ DESEMPEÑO
+
+
+
+
+                            Durante     el     presente    mes
+                            ingresaron 5 solicitudes a la MAO.
+                            Para más información referirse a
+                            la plataforma GPA - Dashboard
+                            MAO.
+
+
+
+
+                                                                 13
+                   Servicio
+                   Telecomunicaciones e Informática
+                 El Servicio de Telecomunicaciones e Informática, incluido el CCTV, busca garantizar la continuidad y
+                 eficiencia operativa mediante procedimientos preventivos, correctivos y sistemas redundantes. La
+                 supervisión verifica aleatoriamente su funcionamiento y registros, evaluando la calidad del servicio y los
+                 resultados del mes octubre de 2026.
+DISPONIBILIDAD
+
+
+
+
+                               Durante el mes de octubre de 2026, los servicios del Centro Cívico Gubernamental
+                               mantuvieron su continuidad, disponibilidad y accesibilidad. En este periodo se
+                               presentaron solicitudes por falta de conectividad a los sistemas de red, derivadas del
+                               corte de energía ocurrido el lunes 19 de octubre. Dichas solicitudes se concentraron en
+                               niveles específicos, en los cuales el IOP atribuye la afectación al disparo del breaker de
+                               las UPS, lo que ocasionó la desenergización de los equipos de telecomunicaciones. El
+                               personal correspondiente atendió la falla y procedió a restablecer los servicios.
+
+
+
+
+                             Con el objetivo de verificar la calidad del servicio, esta supervisión realizó inspecciones
+                             aleatorias en acompañamiento con el personal del IOP, fundamentadas en los
+ CALIDAD
+
+
+
+
+                             indicadores IE-33. Para más detalles, puede consultarse la             plataforma GPA -
+                             Fichas_ST_2026, así mismo se solicitó información correspondiente al indicador IE-06 a
+                             través del escrito AH-CCG-250-2026, del cual fue solicitada una prórroga por parte del
+                             IOP para atender esta solicitud; Para más detalles, puede consultarse la plataforma GPA.
+
+                             Indicadores Inspeccionados:
+
+                               ➔    ST: IE-33
+                               ➔    ST: IE-06
+
+
+
+                             Durante     el    presente   mes
+ DESEMPEÑO
+
+
+
+
+                             ingresaron 6 solicitud a la MAO.
+                             Para más información referirse a
+                             la plataforma GPA - Dashboard
+                             MAO.
+
+
+
+
+                                                                  14
+                  Servicio
+                  Seguridad y Vigilancia
+                 El servicio tiene como objetivo garantizar la seguridad de trabajadores, visitantes y espacios del CCG,
+                 proyectando una imagen segura de las instalaciones. La supervisión inspecciona aleatoriamente el
+                 funcionamiento, registros y respuestas ante riesgos del IOP, evaluando los resultados de Octubre de
+                 2026.
+DISPONIBILIDAD
+
+
+
+
+                             El Inversionista Operador Privado (IOP) ha contratado los servicios de la empresa EMISE
+                             como subcontratista para la gestión de las actividades contractuales relacionadas con el
+                             Servicio de Seguridad y Vigilancia del proyecto. Dicho servicio se ha prestado con
+                             normalidad; no obstante, en comparación con el mes de septiembre, durante el mes de
+                             octubre no se han registrado hechos relevantes dentro del proyecto, tales como
+                             manifestaciones por despidos, así como concentraciones de personas afines a partidos
+                             políticos.
+
+
+                              Con el objetivo de verificar la calidad del servicio, esta supervisión realizó inspecciones
+                              aleatorias. Para más detalles, consultar en la plataforma GPA - Fichas_SS_2026. Asimismo,
+                              se presentó en relación incidente relacionado con el uso de un tope en la puerta de las
+                              oficinas de SEFIN, se emitió un reporte a través del escrito AH-CCG-241-2026 , sobre el
+ CALIDAD
+
+
+
+
+                              reclamo presentado por el personal del RDC.Para más detalles, consultar en la
+                              plataforma GPA
+
+                              Indicadores Inspeccionados:
+
+                               ➔     SS: IE-27
+                               ➔     SS: IE-07
+ DESEMPEÑO
+
+
+
+
+                             Durante el presente mes no ingresaron (0) solicitudes de servicio a la MAO.
+                             Para más información referirse a la plataforma GPA - Dashboard MAO.
+
+
+
+
+                                                                 15
+Solicitudes Adicionales Relacionadas con el Servicio de
+Seguridad y Vigilancia
+
+
+   Accesos de Personal                                       Solicitud de Apoyo con
+       (Ingresos)                                            personal de Seguridad
+
+
+  Accesos y Egresos de                                     Solicitud de Grabaciones
+Mobiliario/Equipo/Insumos                                  de Cámaras de Seguridad
+
+
+  Accesos y Egresos de                                        Solicitud para uso de
+       Vehículos                                             gradas de Emergencia
+
+    Aplicación MUNILY
+         (Accesos)                                           Restricción de Acceso
+
+
+    Extravíos u objetos                                       Solicitud de Acceso y
+         perdidos                                            Egreso de Elevador VIP
+
+   Listado de Elevador
+        Ejecutivo
+
+
+
+
+                                    Total
+
+Comparativa de solicitudes de accesos, ingresadas a
+través del SIG y MUNILY.
+
+
+                                                              CANTIDAD DE SOLICITUD DE ACCESOS
+ Cabe mencionar que, de acuerdo con la                     A TRAVÉS DE SIG        A TRAVÉS DE MUNILY
+ información        previamente      presentada                  562                      23
+ referente a las solicitudes de accesos, la              TOTAL DE SOLICITUDES            585
+ comparativa en porcentaje de solicitudes
+                                                            % USO DEL SIG               96,07%
+ realizadas a través de la aplicación Munily y el
+                                                          % USO DE MUNILY                3,93%
+ SIG es el siguiente:
+                                                                TOTAL                   100,00%
+
+
+
+
+                                                    16
+                  Servicio
+                  Limpieza
+                 El servicio busca mantener condiciones ambientales de excelencia en el CCG, garantizando limpieza,
+                 desinfección y adecuada gestión de residuos, conforme a la normativa vigente. La supervisión verifica
+                 aleatoriamente su funcionamiento y registros, evaluando la implementación efectiva y flexible del
+                 servicio por parte del IOP, así como los resultados de octubre de 2026.
+DISPONIBILIDAD
+
+
+
+
+                             El servicio de limpieza se encuentra disponible en todo el complejo CCG y es ejecutado
+                             por la empresa Pisos Brillantes, subcontratada por el IOP. En coordinación con la
+                             Supervisión de Operaciones, se realizaron inspecciones aleatorias para verificar el
+                             cumplimiento de las rutinas establecidas en el Manual Operativo vigente.
+
+
+
+
+                             Con el objetivo de verificar la calidad del servicio, esta supervisión realizó inspecciones
+                             aleatorias. Para más detalles, puede consultarse la plataforma GPA – Fichas_SL_2026. Por
+                             otra parte, se envió un incumplimiento al indicador IE-22 a través del escrito
+                             AH-CCG-257-2026;Para más detalles, puede consultarse la plataforma GPA .
+ CALIDAD
+
+
+
+
+                             Indicadores Inspeccionados:                               Incumplimiento en Indicador:
+
+                              ➔    SL: IE-22                                            ➔    SJ: IE-22
+                              ➔    SL: IE-35
+ DESEMPEÑO
+
+
+
+
+                            Durante      el   presente     mes
+                            ingresaron dos (2) solicitudes a la
+                            MAO. Para más información
+                            referirse a la plataforma GPA -
+                            Dashboard MAO.
+
+
+
+
+                                                                  17
+                 Servicio
+                 Primeros Auxilios
+                 El Servicio de Primeros Auxilios garantiza atención inmediata ante emergencias en todas las áreas del
+                 CCG, cubriendo a personal, visitantes y público, conforme a los indicadores de desempeño. La
+                 supervisión evalúa su cumplimiento y los resultados obtenidos en octubre de 2026.
+DISPONIBILIDAD
+
+
+
+
+                             El servicio de primeros auxilios se mantiene disponible en todas las Unidades Funcionales
+                             Autónomas; no obstante, el programa de rutinas no está cargado en la plataforma SIG y
+                             no se generaron órdenes de trabajo programadas este mes.
+
+                             Se han sostenido diversas reuniones con las dependencias que requieren efectuar
+                             regularizaciones en las clínicas que desean gestionar; sin embargo, hasta la fecha, dichas
+                             dependencias no han remitido sus observaciones, conforme a las responsabilidades que
+                             corresponden tanto al IOP como a las instituciones involucradas.
+
+
+
+
+                             Con el objetivo de verificar la calidad del servicio, esta supervisión realizó inspecciones
+                             aleatorias. Para más detalles, consultar en la plataforma GPA - Fichas_SPA_2026.
+ CALIDAD
+
+
+
+
+                             Indicadores Inspeccionados:
+
+                              ➔    SPA: IE-10
+                              ➔    SPA: IE-07
+
+
+
+
+                             Durante      el    presente    mes
+ DESEMPEÑO
+
+
+
+
+                             ingresaron 2 solicitudes a la MAO
+                             y de manera presencial se tiene
+                             registro en el SIG de 3 atenciones.
+                             Para más información referirse a
+                             la plataforma GPA - Dashboard
+                             MAO.
+
+
+
+                                                                   18
+                 Servicio
+                 Estacionamiento sin Cobro
+                 El servicio de estacionamiento sin cobro para funcionarios busca gestionar adecuadamente las áreas
+                 designadas en el CCG, garantizando comodidad, seguridad y accesibilidad, conforme a los
+                 indicadores establecidos. Debe ser un servicio completo, programado, reactivo y confiable.
+DISPONIBILIDAD
+
+
+
+
+                            El contrato APP establece 520 cajones para este servicio, cantidad que se encuentra
+                            actualmente asignada, según el informe mensual del IOP correspondiente a septiembre
+                            de 2026 (DOIH-CCG-802-2026) .
+
+                            El servicio de estacionamiento opera de manera regular. De igual forma, el IOP está
+                            implementando un nuevo sistema de entradas y salidas por medio de códigos QR.
+
+
+
+
+                            Con el objetivo de verificar la calidad del servicio, esta Supervisión realizó inspecciones
+ CALIDAD
+
+
+
+
+                            aleatorias. ; Para más detalles, consultar en la plataforma GPA- Fichas_SE_2026.
+
+                            Indicadores Inspeccionados:
+
+                              ➔    SEFS: IE-18
+                              ➔    SEFS: IE-14
+ DESEMPEÑO
+
+
+
+
+                            Durante el presente ingresó una
+                            (1) solicitud a la MAO. Para más
+                            información      referirse a  la
+                            plataforma GPA - Dashboard MAO.
+
+
+
+
+                                                                 19
+                 Servicio
+                 Estacionamiento con Cobro
+                 El servicio de estacionamiento con cobro para funcionarios garantiza la operación adecuada de las
+                 áreas asignadas en el CCG, brindando comodidad y seguridad, incluyendo accesibilidad para
+                 personas con discapacidad. Actualmente, los espacios están distribuidos por dependencia en los
+                 sótanos 0, 1 y 2B.
+
+                             Desde mayo de 2022, DOIH gestiona directamente el servicio de estacionamiento con
+                             cobro, operando de 6:20 a.m. a 6:20 p.m., en todas las casetas y hasta las 8:20 p.m. en la
+                             caseta de salida Águila. El IOP asignó 400 espacios para octubre de 2026 y mantiene
+DISPONIBILIDAD
+
+
+
+
+                             1,624 espacios ocupados bajo acuerdos temporales, según el informe de
+                             Estacionamiento, enviado por el IOP mediante el oficio DOIH-CCG-802-2026.
+
+                             En enero de 2026, el Inversionista Operador Privado (IOP) presentó una propuesta de
+                             ajuste tarifario, la cual fue formalmente comunicada al RDC mediante oficio
+                             DOIH-CCG-033-2026. Posteriormente, se sostuvo una reunión de coordinación entre el
+                             RDC, el IOP y GPA, en la cual se acordó que el RDC emitirá un análisis técnico respecto a
+                             la propuesta planteada. Dicho análisis fue remitido a través del oficio
+                             RDC-PCCG-0071-2026, mediante el cual se recomienda no aplicar el ajuste en las tarifas
+                             de estacionamiento hasta que se elabore y valide un estudio de mercado que sustente
+                             técnica y económicamente la viabilidad de la modificación tarifaria propuesta. El IOP no
+                             ha contestado dicho oficio.
+
+                            Con el objetivo de verificar la calidad del servicio, esta Supervisión realizó inspecciones
+ CALIDAD
+
+
+
+
+                            aleatorias. Para más detalles, consultar la plataforma GPA, apartado Fichas_SE_2026. Por
+                            otra parte, el IOP solicitó una prórroga relacionada con el indicador IE-15, mediante el
+                            escrito DOIH-CCG-845-2026,en respuesta al AH-CCG-235-2026. Asimismo, para el
+                            indicador IE-18, correspondiente al servicio para funcionarios con cobro, presentó la
+                            solicitud mediante el escrito DOIH-CCG-852-2026;para más información referirse a la
+                            plataforma GPA.
+
+                            Indicadores Inspeccionados:
+
+                             ➔     SEF: IE-11
+                             ➔     SEF: IE-14
+ DESEMPEÑO
+
+
+
+
+                             Durante el presente mes no ingresaron una solicitudes a la MAO, Para más
+                             información referirse a la plataforma GPA - Dashboard MAO.
+
+
+
+
+                                                                20
+                 Servicio
+                 Estacionamiento para Visitas
+                 El servicio de estacionamiento para visitas en el CCG asegura una adecuada administración de los
+                 espacios, brindando comodidad, seguridad y accesibilidad. Desde el 30 de mayo de 2022, el servicio
+                 es atendido directamente por personal de DOIH tras el retiro del subcontratista Grupo Kiri.
+
+
+                             Actualmente, el servicio opera en Sótanos 2A, 3 y 4, con 1,874 cajones disponibles, ya
+                             descontados los asignados a funcionarios y los reportados como pérdida por TECNISA.
+DISPONIBILIDAD
+
+
+
+
+                             El horario es de 7:00 a.m. a 5:00 p.m., para el servicio de estacionamiento para visitas.
+
+                             En enero de 2026, el Inversionista Operador Privado (IOP) presentó una propuesta de
+                             ajuste tarifario, la cual fue formalmente comunicada al RDC mediante oficio
+                             DOIH-CCG-033-2026. Posteriormente, se sostuvo una reunión de coordinación entre el
+                             RDC, el IOP y GPA, en la cual se acordó que el RDC emitiría un análisis técnico respecto a
+                             la propuesta planteada. Dicho análisis fue remitido a través del oficio
+                             RDC-PCCG-0071-2026, mediante el cual se recomienda no aplicar el ajuste en las tarifas
+                             de estacionamiento hasta que se elabore y valide un estudio de mercado que sustente
+                             técnica y económicamente la viabilidad de la modificación tarifaria propuesta. El IOP no
+                             ha contestado dicho oficio.
+ CALIDAD
+
+
+
+
+                            Con el objetivo de verificar la calidad del servicio, esta Supervisión realizó inspecciones
+                            aleatorias. ;Para más detalles, consultar en la plataforma GPA - Fichas_SE_2026. Por otra
+                            parte, el IOP a través del escrito ha solicitado una prórroga al escrito DOIH-CCG-852-2026
+                            sobre el indicador indicador IE-18 del servicio de estacionamientos para visitas.;Para más
+                            detalles, consultar en la plataforma GPA .
+
+                            Indicadores Inspeccionados:
+
+                              ➔    SEV: IE-18
+                              ➔    SEV: IE-12
+ DESEMPEÑO
+
+
+
+
+                              Durante el presente ingresó
+                              una(1) solicitud según la MAO,
+                              esta misma fue aperturada por
+                              el IOP. Para más información
+                              referirse a la plataforma GPA -
+                              Dashboard MAO.
+
+
+                                                                 21
+                 Servicio
+                 Locales Comerciales
+                 El Servicio de locales comerciales consistirá en la gestión integral de cada local y máquina
+                 expendedora dentro de los edificios del CCG, a fin de asegurar el nivel de excelencia de la prestación
+                 del servicio. El Servicio, así mismo, será responsable de establecer las condiciones de funcionamiento
+                 para garantizar un buen nivel de atención a los usuarios de acuerdo a las mejores prácticas de
+                 seguridad y calidad.
+
+
+                             Al cierre de septiembre de 2026, operaban diecisiete (17) locales comerciales en el CCG,
+DISPONIBILIDAD
+
+
+
+
+                             equivalentes a un 70 % de ocupación. Asimismo, se encontraban instaladas cuatro (4)
+                             máquinas expendedoras y dos (2) máquinas de postres. El 3 de septiembre se notificó la
+                             incorporación del local B-04 Claro mediante el escrito DOIH-CCG-690-2026.
+                             Posteriormente, se dio seguimiento mediante el escrito AH-CCG-219-2026, y el RDC
+                             aprobó su incorporación mediante RDC-PCCG-0811-2026. Sin embargo, aún se
+                             encuentra pendiente la respuesta a las observaciones realizadas por la Supervisión
+                             respecto al costo del arrendamiento. Por otra parte, mediante el escrito
+                             DOIH-CCG-759-2026, el IOP notificó la incorporación del local T2-01 INJUPEMP, al cual la
+                             GPA dio seguimiento mediante el escrito AH-CCG-239-2026, en el que también se
+                             formularon observaciones relacionadas con el costo del arrendamiento;Para más
+                             información referirse a la plataforma GPA. Durante una inspección realizada, se constató
+                             que PACASA había desocupado el local comercial, dejándolo disponible.
+
+                             Con el objetivo de verificar la calidad del servicio, esta Supervisión realizó inspecciones
+ CALIDAD
+
+
+
+
+                             aleatorias. Para más detalles, consultar la plataforma GPA, apartado Fichas_SC_2026.
+                             Asimismo, en cumplimiento del indicador IE-08, se solicitó información relacionada con la
+                             renovación de los contratos de las empresas encargadas de las máquinas expendedoras
+                             de café y postres. Al respecto, el IOP respondió la documentación faltante mediante el
+                             escrito DOIH-CCG-844-2026 ;Para más información referirse a la plataforma GPA.
+
+                             Indicadores Inspeccionados:
+
+                              ➔     SC:IE:12
+                              ➔     SC:IE:15
+                              ➔     SC:IE:16
+ DESEMPEÑO
+
+
+
+
+                             Durante el presente no ingresaron solicitudes a la MAO. Para más información referirse a
+                             la plataforma GPA - Dashboard MAO.
+
+
+
+
+                                                                 22
+Análisis de Operación
+por Gestión
+
+
+
+
+Mesa de Atención Operativa (MAO)
+
+GPA por medio de la herramienta alterna que creó, revisó el registro de servicios de atención al
+usuario en la MAO, en donde con corte al 31 de Octubre del 2026 se registraron 2,519 solicitudes, y
+según las consideraciones que realiza esta supervisión, 2,297 se refieren a solicitudes adicionales y
+222 como solicitudes de servicio.
+
+
+
+
+                                                                                                        23
+  Mesa de Atención Operativa
+  (MAO)
+
+
+
+
+Según el análisis de esta Supervisión, se
+registraron 222 solicitudes de servicio,
+mientras que el IOP reportó 222 en la MAO.
+
+
+
+
+      A continuación, se presenta gráfica del registro de las solicitudes
+      de servicio en la MAO, según consideraciones de GPA y el IOP.
+
+
+
+
+                                             24
+ Según la gráfica presentada anteriormente, las diferencias radican en:
+
+  Servicio de Mantenimiento (SM)
+GPA reporta 204 solicitudes, mientras que el IOP registró 201. La MAO clasificó de forma
+incorrecta 7 solicitud como Telecomunicaciones, cuando corresponden a Mantenimiento,
+también la MAO clasificó erróneamente 1 solicitud como Adicional cuando corresponden al
+Servicio de Mantenimiento. Así mismo, clasificó de forma incorrecta 3 solicitud como
+Provisión, cuando corresponden a Mantenimiento.
+
+  Servicio de Telecomunicaciones e Informática (ST)
+GPA reporta 6 solicitudes, mientras que el IOP registró 13. El IOP clasificó erróneamente 7
+solicitud como de Telecomunicaciones, cuando corresponde a Mantenimiento.
+
+  Servicio de Limpieza (SL)
+GPA reporta 2 solicitudes, mientras que el IOP registró 1. La diferencia se debe a que la MAO
+clasificó erróneamente 1 solicitudes como Adicionales cuando corresponden al Servicio de
+Limpieza.
+
+
+  Servicio de Provisión (SPG)
+GPA reporta 5 solicitudes, mientras que el IOP registró 2. La diferencia se debe a que la MAO
+clasificó erróneamente 3 solicitud como Solicitud del Servicio de Mantenimiento cuando
+corresponden al Servicio de Provisión.
+
+
+ Seguimiento de funcionamiento de la plataforma (MAO)
+Esta Supervisión GPA realizó observaciones y revisiones aleatorias en la plataforma SIG
+para verificar operación y disponibilidad, y se identificó lentitud en la navegación durante
+Octubre de 2026, este tema se está escenario se está volviendo más frecuente.
+
+El 02 de Noviembre de 2026, se detectaron cambios en los registros de solicitudes de
+servicio en el software de gestión de la MAO, elaborando un informe sobre la
+categorización errónea de solicitudes. (Para más información referirse a la plataforma
+GPA - INF GPA MAO_Informe_Registro erróneo de solicitudes de servicios de la MAO).
+
+Además, en Octubre de 2026, se revisaron aleatoriamente los indicadores de gestión de la
+Mesa de Ayuda Operativa. (Para más detalles, consultar en la plataforma GPA -
+Fichas_MAO_2026. ).
+Indicadores Inspeccionados:
+
+  ➔    MAO: IG3.08
+  ➔    MAO: IG3.09
+  ➔    MAO: IG3.12
+  ➔    MAO: IG3.13
+
+
+
+
+                                           25
+  Histórico de Solicitudes de Servicio
+  (MAO)
+
+  El análisis histórico de solicitudes de servicio muestra una disminución en octubre de 2026, con 222
+  solicitudes frente a 262 en agosto, lo que representa una aumento del 15.26%.
+
+  Esta Supervisión GPA dará seguimiento a cada solicitud, evaluando fallas y posibles incidencias
+  que puedan afectar la calidad de los servicios prestados por el Inversionista Operador Privado.
+
+
+
+
+En el gráfico anterior, se identifica en el mes octubre un disminución de 40 solicitudes, en el promedio
+de la eficiencia de rectificación de las solicitudes del servicio, respecto al mes anterior. Cabe destacar
+que, en este periodo se generó una disminución en la cantidad de solicitudes de servicio.
+
+
+
+
+                                                  26
+ Reporte Mensual de Desempeño y
+ Pagos (RMDP)
+
+Al corte del presente informe, el Inversionista Operador Privado ya remitió el RMDP correspondiente a julio
+de 2026. Para más información referirse a la plataforma GPA - Inf GPA _ Informe Mensual de Solicitudes de
+Servicio Reportadas por la Mesa de Atención al Usuario (MAO). A continuación, se presenta diferencias
+acumulada en los cálculos de la Deductiva aplicada (DAI) entre el IOP y GPA hasta el cierre del último
+mes analizado.
+
+
+
+
+                     DAI - IOP                                       DAI - GPA
+
+
+
+
+                                           Diferencias
+
+
+
+
+Como seguimiento a las áreas operativas y al mantenimiento preventivo dentro del CCG,
+específicamente en el helipuerto de la Torre 1, se informa que a la fecha no se cuenta con
+documentación que soporte la ejecución de mantenimientos por parte del Inversionista Operador
+Privado (IOP). En este sentido, se encuentra a la espera de las gestiones necesarias para que las
+Supervisiones y la SAPP realicen la supervisión técnica integral, con el objetivo de determinar formalmente
+si existe un incumplimiento en la etapa de construcción o en la disponibilidad operativa del servicio.
+
+
+
+
+                                                                                                       27
+    Medio Ambiente y Protección
+    Civil
+
+El IOP ha informado, a través de la MAO, que se encuentra realizando la formación de brigadistas con el
+apoyo del Heroico y Benemérito Cuerpo de Bomberos de Honduras. Durante el mes de octubre de 2026, se
+realizó la formación de brigadistas en el Cuerpo Bajo C (CBC);plataforma GPA - Fichas _PC
+
+Por otra parte, se notificó una falla conforme al indicador IG6.08, ya que se observó a un trabajador utilizando
+una pulidora/lijadora en el área de parqueos, sin delimitar ni señalizar el área de trabajo, con el cable
+extendido sobre el piso y sin equipo de protección completo (lentes, chaleco reflectivo y protección
+respiratoria).Para más información referirse a la plataforma GPA - Fichas _PC.
+
+
+
+
+          Unidades Certiﬁcadas
+          Por Bomberos, 2026-2027
+                                                                         Certiﬁcado
+
+
+
+
+                    Certiﬁcado                          Certiﬁcado
+                                                                                             TORRE 2
+                                                                               TORRE 1
+
+
+
+
+                       CBA                CBB                CBC
+
+
+
+                                                    SÓTANOS
+
+                                                    Certiﬁcado
+
+                                                                                                         28
+Conclusiones
+
+
+
+
+               29
+●   Operación del CCG:
+    El complejo opera normalmente, con incremento en visitas y posible ocupación total al 100%.
+●   Mesa de Atención
+    Es necesario que se realicen trabajos en el SIG para que el acceso a la información que se
+    registra en dicha plataforma sea más fluida, ya que en los últimos meses la lentitud de la
+    misma se presenta de manera más frecuente.
+●   Mantenimiento e Infraestructura
+    Las fallas continúan concentrándose en HVAC e infraestructura, manteniendo una tendencia
+    recurrente que ha sido señalada en los meses anteriores, sin evidenciar mejoras sostenidas. Esto
+    refleja que las acciones implementadas por el IOP no han sido suficientes para corregir las
+    deficiencias identificadas y evitar su repetición. El desempeño del servicio se mantiene en un
+    56%, sin avances respecto a los resultados previamente reportados.
+
+●   Jardinería
+    Se requiere la reposición de especies vegetales deterioradas en diversas jardineras y terrazas del
+    complejo CCG.
+●   Provisión y Gestión de Servicios Públicos
+    En octubre, el servicio se mantuvo disponible en todas las instalaciones del CCG. Se registraron
+    2 fugas en tuberías de suministro de agua tratada y agua potable respectivamente.
+    Actualmente se mantienen racionamientos de agua potable a raiz de la crisis hidrica
+    municipal. El desempeño alcanzó un 100% según los indicadores de mejora continua.
+●   Telecomunicaciones
+    Durante el mes de octubre se registraron solicitudes de atención por conectividad en puntos
+    de red, asociados a VLAN de red distintas a las requeridas por el equipo. Asimismo, se
+    recibieron solicitudes de personalización del directorio telefónico de equipos asignados, así
+    como de pruebas de conectividad de los sistemas de red.
+●   Seguridad y Vigilancia
+    El servicio de seguridad ha mostrado disposición para colaborar, tratándose de situaciones
+    originadas por acciones de personas pertenecientes a distintas dependencias. Al entrar solo
+    una solicitud de servicio, no es posible realizar el cálculo de la eficiencia.
+●   Limpieza y Gestión de Residuos
+    El Servicio de Limpieza requiere incorporó medidas de mitigación mejoró la coordinación y
+    comunicación con los demás servicios en los casos en que no exista suministro de agua potable,
+    agua tratada o se presenten interrupciones en ambos servicios.
+●   Medio Ambiente y Protección Civil
+    En octubre de 2026, el IOP comunicó mediante la MAO la formación de brigadistas para
+    apoyar en evacuaciones y emergencias.
+●   Estacionamientos
+    Es necesario renovar equipos básicos (conos, cintas y accesorios) para garantizar su
+    operación.
+●   Locales Comerciales
+    Se deben resolver problemas de gas, provisión de productos, instalación pendiente de
+    máquinas expendedoras y cajeros automáticos.
+
+●   Primeros Auxilios
+    El servicio opera sin interrupciones, con un desempeño del 100% y eficiencia del 100%,
+    registrando 3 atenciones presenciales. Hasta el momento, no se ha recibido respuesta sobre
+    las regularizaciones de las clínicas en algunas dependencias.
+
+                                             30
+Adjuntos
+
+
+
+
+              Presiona para poder visualizar la
+      Plataforma de Administración de la Información
+
+
+
+
+                          31
+
