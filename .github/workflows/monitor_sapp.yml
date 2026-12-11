@@ -1,0 +1,36 @@
+# S505 — Revisa cada lunes si la SAPP publicó o retiró documentos APP.
+# Si hay cambios: actualiza app_sapp/salida/ y abre un aviso (issue) en este repositorio.
+name: Monitor SAPP
+on:
+  schedule:
+    - cron: '17 13 * * 1'   # lunes 7:17 a. m. hora de Honduras
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Leer la SAPP
+        working-directory: app_sapp
+        run: |
+          cp salida/documentos.csv salida/documentos_anterior.csv
+          python3 scrape_sapp.py || echo "La SAPP no respondió"
+          python3 monitor_sapp.py | tee -a "$GITHUB_ENV"
+      - name: Guardar y avisar
+        if: env.CAMBIOS == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm app_sapp/salida/documentos_anterior.csv
+          git config user.name "sentinel-monitor"
+          git config user.email "sentinel-monitor@users.noreply.github.com"
+          git add app_sapp/salida/documentos.csv app_sapp/salida/proyectos.json
+          git commit -m "Monitor SAPP: documentos actualizados $(date +%F)" || true
+          git push
+          gh issue create --title "SAPP: cambios en documentos APP ($(date +%F))" --body-file app_sapp/salida/aviso.md
