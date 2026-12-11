@@ -7,7 +7,7 @@ Consulta sobre `alerts` (sin duplicados), `ea_empresas` (Registro Mercantil, sol
 |---|---|---|
 | CI GRODCO (Colombia y Panamá) | Consorcio ADASA | Sin contratos ni registro |
 | PRODECON (Profesionales de la Construcción S.A. de C.V.) | Consorcio ADASA | **44 alertas, L145.4M (2019-2026)**, 7 entidades; L110M con SIT/Infraestructura, también INVEST-H/MCA y Conservación Vial. Severidad hasta ALTA |
-| Nippon Koei / Nippon Koei LAC | Supervisor | **Consorcio COINTEC-Nippon Koei LAC-GATESA: L88.1M con ENEE** (alerta ALTA "proveedor sin historial") |
+| Nippon Koei / Nippon Koei LAC | Supervisor | **Consorcio COINTEC-Nippon Koei LAC-GATESA: L88.1M con ENEE** (contrato 29/2022 de supervisión, 3 pagos 2023-2026; 1 alerta alta y 2 bajas por "proveedor sin historial"; proyecto distinto al Corredor Turístico) |
 | Gabinete Técnico S.A. de C.V. (GATESA) | Supervisor | **18 alertas, L33.6M (2020-2026)**, 9 entidades (SIT, INVEST-H, FHIS…); severidad baja/media |
 | Antonio Tavel Molina | Representante legal de ADASA | Socio en Registro: Corporación de Desarrollo Comercial S.A. (con familia Tavel). Familiares Tavel en Comunicaciones IBW, Telefónica Celular, ATEXA: contratos menores (<L0.3M) |
 | Socios de PRODECON (familia Gámez Panchame, Víctor E. López Amaya) | — | Socios de ~15 empresas más (inversiones, energía, minería, turismo); ninguna con contratos en Sentinel |
