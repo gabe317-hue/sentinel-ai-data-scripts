@@ -18,7 +18,7 @@ Fuentes: expediente SAPP en `pdf/` y `txt/` (número de archivo entre paréntesi
 | 8-abr-2015 | ADASA firma su crédito con los bancos acreedores | (11, OCR) |
 | 25-ago-2015 | SAPP rechaza el nuevo diseño del puente sobre el río Humuya propuesto por ADASA | (24) |
 | 17-jun-2016 | SAPP recibe las obras de "puesta a punto" (116.7 km) | (24) |
-| 7-oct-2016 | Empieza la explotación: ADASA comienza a cobrar peaje | (11, OCR) |
+| 17-oct-2016 | Empieza la explotación: ADASA comienza a cobrar peaje | (11, OCR) |
 | nov-2016 | SAPP verifica una inversión de ADASA de US$33.3M (Acta 48-SAPP, 14-feb-2017) | (24) |
 | **3-abr-2017** | **Adenda Nº 5**: el encabezado nombra a Roberto Ordóñez por INSEP, pero la firma **Roberto Pineda** ("Secretario de Estado por Ley"; verificado en el PDF, S506), con Gámez (COALIANZA) y Antonio Tavel Molina (ADASA): el Estado paga una remuneración diaria cuando no se puede cobrar peaje por protestas. SAPP da su no objeción el mismo día | (11, OCR); (24) |
 | 28-ago-2017 | SAPP multa a ADASA con US$45,000 por no entregar la garantía de operación (recurrida) | (25) |
